@@ -1,0 +1,9 @@
+pytest==7.4.3
+pytest-playwright==0.4.4
+pytest-allure-adaptor==1.7.9
+allure-pytest==2.13.2
+pytest-xdist==3.5.0
+pytest-html==4.1.1
+python-dotenv==1.0.0
+requests==2.31.0
+faker==20.1.0

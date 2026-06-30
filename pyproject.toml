@@ -1,0 +1,17 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = """
+  --alluredir=allure-results
+  --clean-alluredir
+  --browser chromium
+  --screenshot=only-on-failure
+  
+  
+  -v
+"""
+
+[tool.playwright]
+base_url = "https://www.saucedemo.com"

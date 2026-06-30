@@ -1,6 +1,6 @@
 # 🛒 E-Commerce Automation Test Suite
 
-![Tests](https://github.com/YOUR_USERNAME/ecommerce-test-suite/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/Shank1301/ecommerce-test-suite/actions/workflows/tests.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Playwright](https://img.shields.io/badge/Playwright-latest-green)
 ![Allure](https://img.shields.io/badge/Reports-Allure-orange)
@@ -42,7 +42,7 @@ ecommerce-test-suite/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/ecommerce-test-suite.git
+git clone https://github.com/Shank1301/ecommerce-test-suite.git
 cd ecommerce-test-suite
 
 # 2. Create virtual environment
@@ -89,12 +89,13 @@ Push to `main` or open a PR — tests run automatically.
 View results under the **Actions** tab on GitHub.
 
 ---
+## Test Results
 
-## 🎯 Test Coverage
+✅ **18/18 tests passing**
 
-| Flow | Tests |
-|------|-------|
-| Login | Valid, invalid, locked user, empty fields |
-| Products | List, add to cart, sort by price |
-| Cart | View, remove items, continue shopping |
-| Checkout | Full flow, validation, cancel, order total |
+| Suite | Tests | Coverage |
+|---|---|---|
+| Login | 4 | Valid login, invalid password, empty fields, locked user |
+| Products | 5 | Listing, add to cart, sort by price (asc/desc) |
+| Cart | 4 | View items, remove items, continue shopping, checkout |
+| Checkout | 5 | Full purchase flow, validation, cancel, order total |
